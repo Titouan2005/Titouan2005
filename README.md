@@ -1,6 +1,4 @@
-# Hey, I'm Titouan! 👋
-
-![Banner](https://capsule-render.vercel.app/api?type=waving&height=200&color=0%3A112440%2C100%3A1b365d&section=header&reversal=false&text=Titouan%20Le%20Neun&textBg=false&fontColor=FFFFFF&fontSize=38&fontAlign=50&fontAlignY=42&rotate=0&strokeWidth=0&desc=Computer%20Science%20Student%20%C2%B7%20Full-Stack%20%26%20IT%20Systems&descSize=18&descAlign=50&descAlignY=64)
+![Titouan Le Neun Banner](./banner.svg)
 
 ## About Me
 
