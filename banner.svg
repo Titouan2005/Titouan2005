@@ -1,0 +1,24 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1b2a"/>
+      <stop offset="55%" stop-color="#1b365d"/>
+      <stop offset="100%" stop-color="#274c77"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.28"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid)"/>
+  <path d="M0 195 C 280 250, 520 140, 820 205 C 990 240, 1110 185, 1200 165 L 1200 260 L 0 260 Z" fill="url(#accent)"/>
+  <path d="M0 220 C 320 175, 650 255, 960 190 C 1080 165, 1150 185, 1200 195 L 1200 260 L 0 260 Z" fill="#ffffff" fill-opacity="0.06"/>
+  <text x="600" y="114" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="0.8">Titouan Le Neun</text>
+  <text x="600" y="156" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="500" letter-spacing="0.4">Computer Science Student · Full-Stack Dev &amp; IT Systems</text>
+  <text x="600" y="192" text-anchor="middle" fill="#93c5fd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="1.2">UNIVERSITÉ PARIS CITÉ · EX-TU DUBLIN · PARIS, FRANCE</text>
+</svg>
